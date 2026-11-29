@@ -1,0 +1,6 @@
+{
+  "name": "GhostTester",
+  "description": "Autonomous QA and full-stack debugging workbench that analyzes screen recordings alongside source files to pinpoint bugs, generate Playwright reproduction tests, and output complete code patches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
